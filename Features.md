@@ -1,4 +1,4 @@
-#### Kuroro 0.0.1 Features
+#### Kuroro 0.0.1-Features
 
 * Broker Cluster
 * Message Dispatching Features
