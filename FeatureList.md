@@ -1,13 +1,17 @@
-#### Kuroro 第一版特性
-* 消息同步生产
-* 消息异步生产
-* 消息体压缩
-* 支持多种消息体格式
-* MongoDB做为存储，MongoDB复制集的方式保证高可用
-* 基于MongoDB的Capped模式定容集合的淘汰机制
-* 支持消息写入级别，保证消息可靠性
-* topic元数据的管理
-* 消息生产和消费的实时报表
-* 竞争消费和全量消费
-* 消费模式：支持最多一次和至少一次
-* 消费者状态查看
+#### Kuroro 0.0.1 Features
+----
+* Broker Cluster
+* Message Dispatching Features
+    * Sync Produce
+    * Async Produce
+    * Message Compression
+    * Multiple Message Formats
+* MongoDB Replicat
+* MongoDB Capped
+* Advisory Message
+* Topic Management
+* Message Real-time Report
+* Message Model : At Least Once And At Most Once
+* Consumer Features
+    * Message Groups
+    * Consumer Status
